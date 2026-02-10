@@ -1,0 +1,37 @@
+id_matiere,id_eu,nom_matiere,coefficient
+1,1,statistiques descriptives,3
+2,1,logiciel R,4
+3,1,logiciel Excel,1
+4,2,anglais,4
+5,2,communication,4
+6,2,PPP,4
+7,3,sae 3-01,3
+8,3,sae 3-02,4
+9,3,sae 3-03,2
+10,5,dessin industriel,1
+11,5,logistique,4
+12,5,comptabilité,4
+13,6,sae 4-01,1
+14,6,sae 4-02,3
+15,6,sae 4-03,4
+16,7,probabilités,3
+17,7,anova,1
+18,9,sae 7-01,2
+19,9,sae 7-02,1
+20,9,sae 7-03,1
+21,11,programmation,3
+22,11,mathématiques,2
+23,12,sae 8-01,3
+24,12,sae 8-02,1
+25,12,sae 8-03,1
+26,13,regression,4
+27,13,logiciel PostGreSQL,1
+28,13,enquêtes,3
+29,15,sae 11-01,3
+30,15,sae 11-02,3
+31,15,sae 11-03,3
+32,17,statistiques,1
+33,17,gestion,1
+34,18,sae 12-01,3
+35,18,sae 12-02,1
+36,18,sae 12-03,4

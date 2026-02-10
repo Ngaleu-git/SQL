@@ -1,0 +1,31 @@
+```{bash}
+
+psql -c "\copy note.formations FROM formations.csv WITH DELIMITER ',' ENCODING 'UTF8' CSV HEADER"
+
+```
+
+
+```{bash}
+psql -c "\copy note.unites_enseignement FROM Unites_Enseignement.csv WITH DELIMITER ',' ENCODING 'UTF8' CSV HEADER"
+
+```
+
+
+
+```{bash}
+psql -c "\copy note.matieres FROM matiere.csv WITH DELIMITER ',' ENCODING 'WIN1252' CSV HEADER"
+```
+
+
+```{bash}
+psql -c "\copy note.etudiants FROM etudiants.csv WITH DELIMITER ',' ENCODING 'WIN1252' CSV HEADER"
+```
+
+
+```{bash}
+psql -c "\copy note.evaluations FROM evaluations.csv WITH DELIMITER ',' ENCODING 'WIN1252' CSV HEADER"
+```
+
+
+
+
